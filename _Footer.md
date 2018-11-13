@@ -10,5 +10,8 @@ str : "motor0,motor1,motor2,motor3,motor4"
 
 
 # leapmotion setup
+install leapmotion sdk v2  
+https://developer.leapmotion.com/sdk/v2
 
 # jetson setup
+

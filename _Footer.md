@@ -20,6 +20,7 @@ https://developer.leapmotion.com/sdk/v2
 ## opencv
 
 > Note that the wheel (especially manylinux) format does not currently support properly ARM architecture so there are no packages for ARM based platforms in PyPI.
+
 https://pypi.org/project/opencv-python/
 
 

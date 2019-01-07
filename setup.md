@@ -6,6 +6,7 @@ install leapmotion sdk v2
 https://developer.leapmotion.com/sdk/v2
 
 # jetson setup
+# jetpack
 
 ## opencv
 

@@ -1,6 +1,6 @@
 # 設計
 
-![architecture overview](https://user-images.githubusercontent.com/23027593/52628064-217c3280-2efa-11e9-9d84-8ef92d8af35d.png)
+![architecture overview](https://user-images.githubusercontent.com/23027593/52764770-c024a280-3064-11e9-89ff-b4da4e9ce4b9.png)
 
 # 仕様
 ## 通信

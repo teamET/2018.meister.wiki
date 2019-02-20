@@ -1,7 +1,7 @@
 
 # versions
 
-* l4t 
+* l4t 28.1
 
 ```
 $ head -n 1 /etc/nv_tegra_release

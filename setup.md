@@ -14,7 +14,9 @@ $ head -n 1 /etc/nv_tegra_release
 
     `2.2.1`
 
-* 
+* zed-python-api
+
+https://github.com/stereolabs/zed-python-api/tree/v2.1.x
 
 # leapmotion setup
 install leapmotion sdk v2  

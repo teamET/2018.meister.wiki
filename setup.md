@@ -1,5 +1,18 @@
 
+# versions
 
+* l4t 
+
+```
+$ head -n 1 /etc/nv_tegra_release
+# R28 (release), REVISION: 1.0, GCID: 9379712, BOARD: t186ref, EABI: aarch64, DATE: Thu Jul 20 07:59:31 UTC 2017
+```
+
+* cuda
+
+* zed sdk
+
+* 
 
 # leapmotion setup
 install leapmotion sdk v2  

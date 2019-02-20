@@ -12,6 +12,8 @@ $ head -n 1 /etc/nv_tegra_release
 
 * zed sdk
 
+    `2.2.1`
+
 * 
 
 # leapmotion setup

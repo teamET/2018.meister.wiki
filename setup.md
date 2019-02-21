@@ -10,6 +10,14 @@ $ head -n 1 /etc/nv_tegra_release
 
 * cuda
 
+```
+$ nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2016 NVIDIA Corporation
+Built on Mon_Mar_20_17:07:33_CDT_2017
+Cuda compilation tools, release 8.0, V8.0.72
+```
+
 * zed sdk
 
     `2.2.1`
